@@ -1,0 +1,62 @@
+attempting to launch hw_server
+
+****** Xilinx hw_server v2019.1
+  **** Build date : May 24 2019 at 15:13:31
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+****** Xilinx hw_server v2019.1
+
+  **** Build date : May 24 2019 at 15:13:31
+
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+
+
+INFO: hw_server application started
+
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+
+
+
+initializing
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 21%    0MB   1.6MB/s  ??:?? ETA
+ 36%    1MB   1.4MB/s  ??:?? ETA
+ 51%    1MB   1.3MB/s  ??:?? ETA
+ 66%    2MB   1.3MB/s  ??:?? ETA
+ 79%    3MB   1.2MB/s  ??:?? ETA
+ 97%    3MB   1.2MB/s  00:00 ETA
+100%    3MB   1.2MB/s  00:03    
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release332/hardware/OMR_state_change_app.elf
+	section, .text: 0x00100000 - 0x0012133b
+	section, .init: 0x0012133c - 0x00121347
+	section, .fini: 0x00121348 - 0x00121353
+	section, .rodata: 0x00121358 - 0x00133b43
+	section, .data: 0x00133b48 - 0x0013489f
+	section, .eh_frame: 0x001348a0 - 0x001348a3
+	section, .mmu_tbl: 0x00138000 - 0x0013bfff
+	section, .ARM.exidx: 0x0013c000 - 0x0013c007
+	section, .init_array: 0x0013c008 - 0x0013c00b
+	section, .fini_array: 0x0013c00c - 0x0013c00f
+	section, .bss: 0x0013c020 - 0x002982e3
+	section, .heap: 0x002982e4 - 0x0029a2ef
+	section, .stack: 0x0029a2f0 - 0x0029daef
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 86%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release332/hardware/OMR_state_change_app.elf

@@ -1,0 +1,151 @@
+make: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp'
+"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src'
+"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src'
+"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_4/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/dmaps_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/dmaps_v2_4/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/dmaps_v2_4/src'
+"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_4/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/gpio_v4_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/gpio_v4_4/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/gpio_v4_4/src'
+"Running Make include in ps7_cortexa9_0/libsrc/iicps_v3_9/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/iicps_v3_9/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/iicps_v3_9/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/iicps_v3_9/src'
+"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/scugic_v4_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scugic_v4_0/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scugic_v4_0/src'
+"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_7/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/sdps_v3_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/sdps_v3_7/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/sdps_v3_7/src'
+"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/standalone_v7_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/standalone_v7_0/src'
+make[2]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/standalone_v7_0/src/profile'
+make[2]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/standalone_v7_0/src/profile'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/standalone_v7_0/src'
+"Running Make include in ps7_cortexa9_0/libsrc/textlcd_v1_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/textlcd_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/textlcd_v1_0/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/textlcd_v1_0/src'
+"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_7/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/uartps_v3_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/uartps_v3_7/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/uartps_v3_7/src'
+"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_1/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/xilffs_v4_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xilffs_v4_1/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xilffs_v4_1/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src'
+"Compiling coresightps_dcc"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_5/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src'
+"Compiling cpu_cortexa9"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_7/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+"Compiling ddrps"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+"Compiling devcfg"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_4/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/dmaps_v2_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/dmaps_v2_4/src'
+"Compiling dmaps"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/dmaps_v2_4/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_4/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/gpio_v4_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/gpio_v4_4/src'
+"Compiling gpio"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/gpio_v4_4/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/iicps_v3_9/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/iicps_v3_9/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/iicps_v3_9/src'
+"Compiling iicps"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/iicps_v3_9/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/scugic_v4_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/scugic_v4_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scugic_v4_0/src'
+"Compiling scugic"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scugic_v4_0/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+"Compiling scutimer"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+"Compiling scuwdt"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/sdps_v3_7/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/sdps_v3_7/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/sdps_v3_7/src'
+"Compiling sdps"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/sdps_v3_7/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/standalone_v7_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/standalone_v7_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/standalone_v7_0/src'
+"Compiling standalone"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/standalone_v7_0/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/textlcd_v1_0/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/textlcd_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/textlcd_v1_0/src'
+"Compiling textlcd..."
+make[2]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/textlcd_v1_0/src'
+make[2]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/textlcd_v1_0/src'
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/textlcd_v1_0/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_7/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/uartps_v3_7/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/uartps_v3_7/src'
+"Compiling uartps"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/uartps_v3_7/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+"Compiling xadcps"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+"Running Make libs in ps7_cortexa9_0/libsrc/xilffs_v4_1/src"
+C:/Xilinx/SDK/2019.1/gnuwin/bin/make -C ps7_cortexa9_0/libsrc/xilffs_v4_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -g -Wall -Wextra"
+make[1]: Entering directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xilffs_v4_1/src'
+"Compiling XilFFs Library"
+make[1]: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp/ps7_cortexa9_0/libsrc/xilffs_v4_1/src'
+'Finished building libraries'
+make: Leaving directory '%USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/bsp'

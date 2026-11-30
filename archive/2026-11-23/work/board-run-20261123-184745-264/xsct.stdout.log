@@ -1,0 +1,31 @@
+
+initializing
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 21%    0MB   1.6MB/s  ??:?? ETA
+ 36%    1MB   1.4MB/s  ??:?? ETA
+ 51%    1MB   1.3MB/s  ??:?? ETA
+ 66%    2MB   1.3MB/s  ??:?? ETA
+ 79%    3MB   1.2MB/s  ??:?? ETA
+ 96%    3MB   1.2MB/s  00:00 ETA
+100%    3MB   1.2MB/s  00:03    
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-23/pc-rps-z7020-tk-omr-cnn/OMR_Hyeonseo_6c35af4_CNN_Back_Test/hardware/OMR_state_change_app.elf
+	section, .text: 0x00100000 - 0x0011672f
+	section, .init: 0x00116730 - 0x0011673b
+	section, .fini: 0x0011673c - 0x00116747
+	section, .rodata: 0x00116748 - 0x00118b8b
+	section, .data: 0x00118b90 - 0x001198e7
+	section, .eh_frame: 0x001198e8 - 0x001198eb
+	section, .mmu_tbl: 0x0011c000 - 0x0011ffff
+	section, .ARM.exidx: 0x00120000 - 0x00120007
+	section, .init_array: 0x00120008 - 0x0012000b
+	section, .fini_array: 0x0012000c - 0x0012000f
+	section, .bss: 0x00120020 - 0x00224b43
+	section, .heap: 0x00224b44 - 0x00226b4f
+	section, .stack: 0x00226b50 - 0x0022a34f
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-23/pc-rps-z7020-tk-omr-cnn/OMR_Hyeonseo_6c35af4_CNN_Back_Test/hardware/OMR_state_change_app.elf

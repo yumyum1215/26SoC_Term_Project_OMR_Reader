@@ -1,0 +1,16 @@
+actual math343-last-front 4 15 / 15 0
+actual review331-front 18 20 / 20 0
+actual grade33-front 14 20 / 20 0
+actual math-front-retest 13 15 / 15 0
+actual math-latest-front 14 15 / 15 0
+actual v321-number-front 15 15 / 15 0
+actual v322-repeated-number-front 15 15 / 15 0
+var v322-repeated-number-front 0.5 (-4, 3) [13] [-2]
+var v322-repeated-number-front 0.5 (0, 0) [13] [-2]
+var v322-repeated-number-front 0.5 (5, -3) [13] [-2]
+actual v323-60-front 15 15 / 15 0
+actual v324-front 15 15 / 15 0
+pose and translation Counter({'all': 135, 'after_all': 132, 'before_all': 61, 'old_wrong_choice': np.int64(26), 'new_wrong_choice': np.int64(0)})
+PASS 108 six-subject printed-form cases including wrong, blank and double marks
+Stock-paper edits Counter({'wrong': 80, 'blank': 80, 'double': 80})
+PASS current physical card edits 180

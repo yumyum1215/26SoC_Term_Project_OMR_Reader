@@ -1,0 +1,66 @@
+attempting to launch hw_server
+
+****** Xilinx hw_server v2019.1
+  **** Build date : May 24 2019 at 15:13:31
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+****** Xilinx hw_server v2019.1
+
+  **** Build date : May 24 2019 at 15:13:31
+
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+
+
+INFO: hw_server application started
+
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+
+
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/replay324.elf
+	section, .text: 0x00100000 - 0x00111ed7
+	section, .init: 0x00111ed8 - 0x00111ee3
+	section, .fini: 0x00111ee4 - 0x00111eef
+	section, .rodata: 0x00111ef0 - 0x00113cff
+	section, .data: 0x00113d00 - 0x00114737
+	section, .eh_frame: 0x00114738 - 0x0011473b
+	section, .mmu_tbl: 0x00118000 - 0x0011bfff
+	section, .ARM.exidx: 0x0011c000 - 0x0011c007
+	section, .init_array: 0x0011c008 - 0x0011c00b
+	section, .fini_array: 0x0011c00c - 0x0011c00f
+	section, .bss: 0x0011c020 - 0x001e7a43
+	section, .heap: 0x001e7a44 - 0x001e9a4f
+	section, .stack: 0x001e9a50 - 0x001ed24f
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/replay324.elf
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 94%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/v322-repeated-number-front.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 81%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/v323-92-back.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 81%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/v321-real-back.bin

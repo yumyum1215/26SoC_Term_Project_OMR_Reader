@@ -1,0 +1,97 @@
+attempting to launch hw_server
+
+****** Xilinx hw_server v2019.1
+  **** Build date : May 24 2019 at 15:13:31
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+****** Xilinx hw_server v2019.1
+
+  **** Build date : May 24 2019 at 15:13:31
+
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+
+
+INFO: hw_server application started
+
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+
+
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/math344-board-test.elf
+	section, .text: 0x00100000 - 0x0011c903
+	section, .init: 0x0011c904 - 0x0011c90f
+	section, .fini: 0x0011c910 - 0x0011c91b
+	section, .rodata: 0x0011c920 - 0x0012eaaf
+	section, .data: 0x0012eab0 - 0x0012f4e7
+	section, .eh_frame: 0x0012f4e8 - 0x0012f4eb
+	section, .mmu_tbl: 0x00130000 - 0x00133fff
+	section, .ARM.exidx: 0x00134000 - 0x00134007
+	section, .init_array: 0x00134008 - 0x0013400b
+	section, .fini_array: 0x0013400c - 0x0013400f
+	section, .bss: 0x00134020 - 0x00210a43
+	section, .heap: 0x00210a44 - 0x00212a4f
+	section, .stack: 0x00212a50 - 0x0021624f
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/math344-board-test.elf
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 87%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/math343-last-front.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 87%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/math344-live-double.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 87%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/math344-live-blank.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+100%    0MB   0.0MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/math343-last-answers.bin
+FRAME 0 Q9=1 Q10=5 OBJ=48 WR=16 TOTAL=64 MULTI=0 REVIEW=0 WRONG=d3800
+FRAME 1 Q9=-2 Q10=5 OBJ=44 WR=16 TOTAL=60 MULTI=100 REVIEW=100 WRONG=d3800
+FRAME 2 Q9=1 Q10=-1 OBJ=44 WR=16 TOTAL=60 MULTI=0 REVIEW=0 WRONG=d3a00
+
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release344/hardware/OMR_state_change_app.elf
+	section, .text: 0x00100000 - 0x001219ff
+	section, .init: 0x00121a00 - 0x00121a0b
+	section, .fini: 0x00121a0c - 0x00121a17
+	section, .rodata: 0x00121a18 - 0x0013466b
+	section, .data: 0x00134670 - 0x001353c7
+	section, .eh_frame: 0x001353c8 - 0x001353cb
+	section, .mmu_tbl: 0x00138000 - 0x0013bfff
+	section, .ARM.exidx: 0x0013c000 - 0x0013c007
+	section, .init_array: 0x0013c008 - 0x0013c00b
+	section, .fini_array: 0x0013c00c - 0x0013c00f
+	section, .bss: 0x0013c020 - 0x002982e3
+	section, .heap: 0x002982e4 - 0x0029a2ef
+	section, .stack: 0x0029a2f0 - 0x0029daef
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 93%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release344/hardware/OMR_state_change_app.elf
+NORMAL FIRMWARE STARTED release344

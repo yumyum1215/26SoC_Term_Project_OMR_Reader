@@ -1,0 +1,81 @@
+attempting to launch hw_server
+
+****** Xilinx hw_server v2019.1
+  **** Build date : May 24 2019 at 15:13:31
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+****** Xilinx hw_server v2019.1
+
+  **** Build date : May 24 2019 at 15:13:31
+
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+
+
+INFO: hw_server application started
+
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+
+
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/replay33.elf
+	section, .text: 0x00100000 - 0x00112f53
+	section, .init: 0x00112f54 - 0x00112f5f
+	section, .fini: 0x00112f60 - 0x00112f6b
+	section, .rodata: 0x00112f70 - 0x0011515f
+	section, .data: 0x00115160 - 0x00115b97
+	section, .eh_frame: 0x00115b98 - 0x00115b9b
+	section, .mmu_tbl: 0x00118000 - 0x0011bfff
+	section, .ARM.exidx: 0x0011c000 - 0x0011c007
+	section, .init_array: 0x0011c008 - 0x0011c00b
+	section, .fini_array: 0x0011c00c - 0x0011c00f
+	section, .bss: 0x0011c020 - 0x001e7a43
+	section, .heap: 0x001e7a44 - 0x001e9a4f
+	section, .stack: 0x001e9a50 - 0x001ed24f
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/replay33.elf
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 87%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/v322-repeated-number-front.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 87%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/v323-92-back.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 81%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/v321-real-back.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 75%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/v324-back.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 75%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/back33-pair0.bin
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 81%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/back33-pair1.bin

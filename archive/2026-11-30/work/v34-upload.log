@@ -1,0 +1,85 @@
+attempting to launch hw_server
+
+****** Xilinx hw_server v2019.1
+  **** Build date : May 24 2019 at 15:13:31
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+****** Xilinx hw_server v2019.1
+
+  **** Build date : May 24 2019 at 15:13:31
+
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+
+
+INFO: hw_server application started
+
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+
+
+
+initializing
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 21%    0MB   1.6MB/s  ??:?? ETA
+ 35%    1MB   1.4MB/s  ??:?? ETA
+ 51%    1MB   1.3MB/s  ??:?? ETA
+ 66%    2MB   1.3MB/s  ??:?? ETA
+ 79%    3MB   1.2MB/s  ??:?? ETA
+ 95%    3MB   1.2MB/s  00:00 ETA
+100%    3MB   1.2MB/s  00:03    
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/ui34-probe.elf
+	section, .text: 0x00100000 - 0x001218a7
+	section, .init: 0x001218a8 - 0x001218b3
+	section, .fini: 0x001218b4 - 0x001218bf
+	section, .rodata: 0x001218c0 - 0x001344d3
+	section, .data: 0x001344d8 - 0x0013522f
+	section, .eh_frame: 0x00135230 - 0x00135233
+	section, .mmu_tbl: 0x00138000 - 0x0013bfff
+	section, .ARM.exidx: 0x0013c000 - 0x0013c007
+	section, .init_array: 0x0013c008 - 0x0013c00b
+	section, .fini_array: 0x0013c00c - 0x0013c00f
+	section, .bss: 0x0013c020 - 0x002982e3
+	section, .heap: 0x002982e4 - 0x0029a2ef
+	section, .stack: 0x0029a2f0 - 0x0029daef
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 93%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/ui34-probe.elf
+DISPLAY TEST FRONT ff56ffff, FINAL ff56ff24, WRONG MASKS 00004/50004, AXI READBACK ff56ffff/ff56ff24
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release34/hardware/OMR_state_change_app.elf
+	section, .text: 0x00100000 - 0x001215ff
+	section, .init: 0x00121600 - 0x0012160b
+	section, .fini: 0x0012160c - 0x00121617
+	section, .rodata: 0x00121618 - 0x00134227
+	section, .data: 0x00134228 - 0x00134f7f
+	section, .eh_frame: 0x00134f80 - 0x00134f83
+	section, .mmu_tbl: 0x00138000 - 0x0013bfff
+	section, .ARM.exidx: 0x0013c000 - 0x0013c007
+	section, .init_array: 0x0013c008 - 0x0013c00b
+	section, .fini_array: 0x0013c00c - 0x0013c00f
+	section, .bss: 0x0013c020 - 0x002982e3
+	section, .heap: 0x002982e4 - 0x0029a2ef
+	section, .stack: 0x0029a2f0 - 0x0029daef
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 86%    0MB   0.4MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release34/hardware/OMR_state_change_app.elf
