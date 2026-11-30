@@ -2,6 +2,8 @@
 
 Vivado 2019.1과 Xilinx SDK 2019.1로 빌드한다. 카메라는 실습용 OV5640 모듈을 CAMERA1 커넥터에 연결한다. 카메라 초기화용 VHDL은 실습 자료 `Education.zip`의 `1_End/ch13_pl_cis`에서 가져왔다.
 
+뒷면 CNN 가속기와 학생 ID 진단이 포함된 빌드는 [통합 프로젝트 안내](OMR_Term_Project/README.md)를 참고한다.
+
 ## 빌드와 준비
 
 ```powershell
