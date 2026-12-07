@@ -1,0 +1,39 @@
+#include "omr_fpga_back.h"
+#include "ff.h"
+#include "xil_cache.h"
+#include <stdio.h>
+#include <string.h>
+
+static FATFS card;
+int main(void)
+{
+    char *log=(char *)0xa00000;
+    volatile unsigned *done=(unsigned *)0xa00400;
+    OmrLayout layout={4200,1220};
+    OmrIdentity id;
+    int marks[15];
+    const uint16_t *front=(const uint16_t *)0x800000;
+    int valid=omr_identity(front,&layout,&id,NULL);
+    int sub=omr_subject(front,&layout);
+    int has_marks=omr_front(front,&layout,15,marks);
+    int pos=snprintf(log,1024,"ID %d NUMBER %u SUBJECT %d FRONT ",valid,valid?id.student_number:0,sub);
+    for (int i=0;has_marks && i<15;++i)pos+=snprintf(log+pos,1024-pos,"%d",marks[i]);
+    int loaded=f_mount(&card,"0:",1)==FR_OK ? omr_fpga_model_load_sd() : -1;
+    pos+=snprintf(log+pos,1024-pos,"\nMODEL %d\n",loaded);
+    for(int j=0;!loaded && j<3;j++){
+        const uint16_t *back=(const uint16_t *)(0x900000+j*0x40000);
+        OmrBox boxes[5];
+        const int found=omr_stock_back_boxes(back,boxes);
+        pos+=snprintf(log+pos,1024-pos,"BACK %d LAYOUT %d ANSWERS",j+1,found);
+        for(int i=0;found && i<5;i++) {
+            char text[4];
+            int value=omr_fpga_read_answer(back,&boxes[i],text);
+            pos+=snprintf(log+pos,1024-pos," %d",value);
+        }
+        log[pos++]='\n'; log[pos]=0;
+    }
+    Xil_DCacheFlush();
+    *done=0x4f4d5258U;
+    Xil_DCacheFlush();
+    for (;;) {}
+}

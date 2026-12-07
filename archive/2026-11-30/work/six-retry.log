@@ -1,0 +1,33 @@
+attempting to launch hw_server
+
+****** Xilinx hw_server v2019.1
+  **** Build date : May 24 2019 at 15:13:31
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+****** Xilinx hw_server v2019.1
+
+  **** Build date : May 24 2019 at 15:13:31
+
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+
+
+INFO: hw_server application started
+
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+
+
+no targets found with "name =~ "*Cortex-A9*#0"". available targets:
+  1  DAP (JTAG port open error. AP transaction error, DAP status 30000021)
+  2  xc7z020

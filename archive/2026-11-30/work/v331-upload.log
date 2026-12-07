@@ -1,0 +1,32 @@
+
+initializing
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 21%    0MB   1.6MB/s  ??:?? ETA
+ 36%    1MB   1.4MB/s  ??:?? ETA
+ 51%    1MB   1.3MB/s  ??:?? ETA
+ 66%    2MB   1.3MB/s  ??:?? ETA
+ 79%    3MB   1.2MB/s  ??:?? ETA
+ 95%    3MB   1.2MB/s  00:00 ETA
+100%    3MB   1.2MB/s  00:03    
+
+Downloading Program -- %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release331/hardware/OMR_state_change_app.elf
+	section, .text: 0x00100000 - 0x0012068b
+	section, .init: 0x0012068c - 0x00120697
+	section, .fini: 0x00120698 - 0x001206a3
+	section, .rodata: 0x001206a8 - 0x00132e5b
+	section, .data: 0x00132e60 - 0x00133bb7
+	section, .eh_frame: 0x00133bb8 - 0x00133bbb
+	section, .mmu_tbl: 0x00134000 - 0x00137fff
+	section, .ARM.exidx: 0x00138000 - 0x00138007
+	section, .init_array: 0x00138008 - 0x0013800b
+	section, .fini_array: 0x0013800c - 0x0013800f
+	section, .bss: 0x00138020 - 0x002942e3
+	section, .heap: 0x002942e4 - 0x002962ef
+	section, .stack: 0x002962f0 - 0x00299aef
+
+  0%    0MB   0.0MB/s  ??:?? ETA
+ 64%    0MB   0.3MB/s  ??:?? ETA
+100%    0MB   0.4MB/s  00:00    
+
+Setting PC to Program Start Address 0x00100000
+Successfully downloaded %USERPROFILE%/Documents/Codex/2026-11-30/wlsk/work/release331/hardware/OMR_state_change_app.elf
