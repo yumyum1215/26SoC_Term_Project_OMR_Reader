@@ -16,7 +16,7 @@ HUINS RPS-Z7020-TK · Vivado 2019.1 · Xilinx SDK 2019.1 · v3.4.4
 | SD 카드용 정답·설정·CNN 가중치 | [sd](OMR_Term_project/sd) |
 | 보드 조작, SD 준비, 재빌드 안내 | [프로젝트 안내](OMR_Term_project/README.md) |
 | 시스템 설계 및 기능 분담 | [시스템 아키텍처](docs/system-architecture.md) |
-| 발표 자료 및 답안지 | [docs](docs) |
+| 관련 문서 및 답안지 | [docs](docs) |
 | 개발 일정 | [schedule](docs/schedule.md) |
 
 [시연용 정답표 PDF](docs/answer-sheets/시연용-정답표.pdf) · [과목별 인쇄용 답안지](docs/answer-sheets/forms)
